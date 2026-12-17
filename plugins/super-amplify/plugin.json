@@ -30,7 +30,7 @@
           "Run a Governor preflight policy and PHI/secret check on my proposed changes.",
           "Review my workspace policies and open projects in Super Amplify."
         ],
-        "brandColor": "#6D42D8",
+        "brandColor": "#0F172A",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png"
       },

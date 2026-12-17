@@ -3,18 +3,32 @@
   "name": "io.github.Super-Amplify/super-amplify",
   "title": "Super Amplify",
   "description": "Super Amplify Curator (AI Context & Company Brain) and Governor (AI Governance & policies).",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "websiteUrl": "https://superamplify.com",
   "icons": [
     {
       "src": "https://raw.githubusercontent.com/Super-Amplify/super-amplify-plugin/main/assets/logo-400.png",
       "mimeType": "image/png",
-      "sizes": ["400x400"]
+      "sizes": ["400x400"],
+      "theme": "dark"
     },
     {
-      "src": "https://raw.githubusercontent.com/Super-Amplify/super-amplify-plugin/main/assets/logo.svg",
+      "src": "https://raw.githubusercontent.com/Super-Amplify/super-amplify-plugin/main/assets/logo-light.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"],
+      "theme": "light"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/Super-Amplify/super-amplify-plugin/main/assets/logo-dark.svg",
       "mimeType": "image/svg+xml",
-      "sizes": ["any"]
+      "sizes": ["any"],
+      "theme": "dark"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/Super-Amplify/super-amplify-plugin/main/assets/logo-light.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"],
+      "theme": "light"
     }
   ],
   "repository": {
