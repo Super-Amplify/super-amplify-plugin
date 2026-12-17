@@ -1,0 +1,8 @@
+{
+  "mcp": {
+    "super-amplify": {
+      "type": "remote",
+      "url": "https://superamplify.com/api/agent/mcp"
+    }
+  }
+}

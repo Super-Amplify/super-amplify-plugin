@@ -1,0 +1,10 @@
+id = "super-amplify"
+name = "Super Amplify AI Context & Governance"
+version = "2.0.0"
+schema_version = 1
+authors = ["Super Amplify LLC <support@superamplify.com>"]
+description = "Connect Zed Agent Panel to Super Amplify Curator (organization AI context, Company Brain, ICM+ standards) and Governor (policies, PHI/budget preflight, release readiness) via MCP."
+repository = "https://github.com/Super-Amplify/super-amplify-plugin"
+
+[context_servers.super-amplify]
+name = "Super Amplify"

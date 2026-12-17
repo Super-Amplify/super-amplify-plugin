@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "super-amplify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@superamplify/plugin-mcp",
+        "serve",
+        "--agent",
+        "universal"
+      ]
+    }
+  }
+}

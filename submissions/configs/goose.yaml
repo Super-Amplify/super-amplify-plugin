@@ -1,0 +1,6 @@
+extensions:
+  super-amplify:
+    name: Super Amplify AI Context & Governance
+    type: streamable_http
+    uri: https://superamplify.com/api/agent/mcp
+    enabled: true

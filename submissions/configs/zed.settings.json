@@ -1,0 +1,7 @@
+{
+  "context_servers": {
+    "super-amplify": {
+      "url": "https://superamplify.com/api/agent/mcp"
+    }
+  }
+}

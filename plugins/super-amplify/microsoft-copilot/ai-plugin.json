@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/plugin/v2.3/schema.json",
+  "schema_version": "v2.3",
+  "name_for_human": "Super Amplify AI Context & Governance",
+  "description_for_human": "Connect Microsoft 365 Copilot & Copilot Studio to Super Amplify Curator (AI Context & Company Brain) and Governor (AI Governance & Policies).",
+  "description_for_model": "Scoped remote MCP connector for Super Amplify Curator organization AI context (context.assemble, context.answer, standards.get, metrics.get, curator.icm.*) and Governor AI governance (governance.policies.read, governor.agent.preflight, governor.agent.spend_advisor, governor.agent.audit_evidence, amplify.agent.release_readiness).",
+  "contact_email": "support@superamplify.com",
+  "namespace": "superamplify",
+  "logo_url": "https://superamplify.com/favicon.ico",
+  "privacy_policy_url": "https://superamplify.com/tpolicy#privacy-policy",
+  "legal_info_url": "https://superamplify.com/tpolicy#terms-of-service",
+  "runtimes": [
+    {
+      "type": "RemoteMCPServer",
+      "spec": {
+        "url": "https://superamplify.com/api/agent/mcp"
+      },
+      "auth": {
+        "type": "OAuthPluginVault",
+        "reference_id": "super-amplify-oauth2"
+      },
+      "run_for_functions": [
+        "context.assemble",
+        "context.answer",
+        "context.search",
+        "context.get",
+        "standards.get",
+        "metrics.get",
+        "governance.policies.read",
+        "governor.agent.preflight",
+        "governor.agent.spend_advisor",
+        "governor.agent.audit_evidence",
+        "amplify.agent.task_router",
+        "amplify.agent.release_readiness"
+      ]
+    }
+  ]
+}

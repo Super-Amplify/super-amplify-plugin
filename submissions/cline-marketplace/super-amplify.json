@@ -1,0 +1,19 @@
+{
+  "mcpId": "super-amplify",
+  "githubUrl": "https://github.com/Super-Amplify/super-amplify-plugin",
+  "name": "Super Amplify AI Context & Governance",
+  "author": "Super Amplify LLC",
+  "description": "Connect Cline to Super Amplify Curator (organization AI context, Company Brain, ICM+ standards, metrics) and Governor (policies, PHI/budget preflight, release readiness).",
+  "category": "Productivity",
+  "tags": [
+    "ai-context",
+    "ai-governance",
+    "curator",
+    "governor",
+    "company-brain",
+    "mcp"
+  ],
+  "requiresApiKey": false,
+  "remoteUrl": "https://superamplify.com/api/agent/mcp",
+  "logoUrl": "https://github.com/Super-Amplify/super-amplify-plugin/raw/main/assets/logo.png"
+}

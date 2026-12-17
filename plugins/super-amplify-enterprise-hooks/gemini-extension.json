@@ -1,0 +1,11 @@
+{
+  "name": "super-amplify",
+  "version": "2.0.0",
+  "description": "Connect Google Gemini CLI to Super Amplify Curator (organization AI context, Company Brain, ICM+ standards) and Governor (policies, PHI/budget preflight, model routing, release readiness).",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "super-amplify": {
+      "httpUrl": "https://superamplify.com/api/agent/mcp"
+    }
+  }
+}

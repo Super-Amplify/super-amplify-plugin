@@ -1,0 +1,7 @@
+{
+  "amp.mcpServers": {
+    "super-amplify": {
+      "url": "https://superamplify.com/api/agent/mcp"
+    }
+  }
+}

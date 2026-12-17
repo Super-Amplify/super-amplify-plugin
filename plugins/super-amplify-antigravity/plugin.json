@@ -1,0 +1,18 @@
+{
+  "name": "super-amplify",
+  "displayName": "Super Amplify AI Context & Governance",
+  "version": "2.0.0",
+  "description": "Connect Google Antigravity to Super Amplify Curator (organization AI context, ICM+ standards, Company Brain) and Governor (policies, PHI/budget preflight, release readiness) via scoped MCP.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Assemble my company's Curator AI context and output standards before planning this change",
+    "Run a Governor preflight policy and PHI/secret check on my current plan",
+    "Audit this diff against company standards and run a 3-pass release readiness check"
+  ],
+  "author": {
+    "name": "Super Amplify LLC",
+    "url": "https://superamplify.com"
+  },
+  "homepage": "https://superamplify.com",
+  "repository": "https://github.com/Super-Amplify/super-amplify-plugin"
+}

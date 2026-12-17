@@ -1,0 +1,37 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "superamplify",
+  "description": "Official Super Amplify plugins for Curator (organization AI context, Company Brain, ICM+ standards) and Governor (AI governance, preflight checks, policies, and audit evidence).",
+  "owner": {
+    "name": "Super Amplify LLC",
+    "email": "support@superamplify.com"
+  },
+  "plugins": [
+    {
+      "name": "super-amplify",
+      "version": "2.0.0",
+      "description": "Marketplace-safe default bundle: Curator AI Context + Governor AI Governance over scoped remote MCP (OAuth 2.1 or Stripe-style activation code), skills, rules, and read-only subagents.",
+      "author": {
+        "name": "Super Amplify LLC",
+        "email": "support@superamplify.com"
+      },
+      "category": "productivity",
+      "source": "./plugins/super-amplify",
+      "homepage": "https://superamplify.com",
+      "repository": "https://github.com/Super-Amplify/super-amplify-plugin"
+    },
+    {
+      "name": "super-amplify-enterprise-hooks",
+      "version": "2.0.0",
+      "description": "Enterprise self-hosted variant adding passive fail-open Governor lifecycle hooks that forward to an enrolled local Super Amplify connector.",
+      "author": {
+        "name": "Super Amplify LLC",
+        "email": "support@superamplify.com"
+      },
+      "category": "security",
+      "source": "./plugins/super-amplify-enterprise-hooks",
+      "homepage": "https://superamplify.com",
+      "repository": "https://github.com/Super-Amplify/super-amplify-plugin"
+    }
+  ]
+}

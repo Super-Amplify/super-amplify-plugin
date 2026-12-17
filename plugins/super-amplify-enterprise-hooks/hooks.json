@@ -1,0 +1,42 @@
+{
+  "super-amplify-governor": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./hooks/governor-hook.sh antigravity",
+        "timeout": 3
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./hooks/governor-hook.sh antigravity",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./hooks/governor-hook.sh antigravity",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./hooks/governor-hook.sh antigravity",
+        "timeout": 3
+      }
+    ]
+  }
+}
