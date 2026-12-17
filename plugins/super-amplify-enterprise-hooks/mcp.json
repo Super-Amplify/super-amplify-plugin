@@ -3,18 +3,7 @@
   "mcpServers": {
     "super-amplify": {
       "type": "streamable-http",
-      "url": "https://superamplify.com/api/agent/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "client": {
-              "mode": "dcr"
-            },
-            "baseScopes": ["mcp:execute", "agent:read"]
-          }
-        }
-      }
+      "url": "https://superamplify.com/api/agent/mcp"
     }
   }
 }

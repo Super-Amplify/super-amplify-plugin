@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.superamplify/super-amplify",
-  "title": "Super Amplify AI Context & Governance",
-  "description": "Scoped remote MCP server for Super Amplify Curator (organization AI context, Company Brain, ICM+ standards, coding skills) and Governor (policies, PHI/budget preflight, model routing, audit evidence).",
+  "name": "io.github.Super-Amplify/super-amplify",
+  "title": "Super Amplify",
+  "description": "Super Amplify Curator (AI Context & Company Brain) and Governor (AI Governance & policies).",
   "version": "2.0.0",
   "websiteUrl": "https://superamplify.com",
   "repository": {

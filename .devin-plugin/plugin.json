@@ -3,7 +3,7 @@
   "displayName": "Super Amplify",
   "version": "2.0.0",
   "description": "Query organization AI context from Curator and run Governor policy, PHI, budget, and release readiness checks",
-  "shortDescription": "AI Context (Curator) & AI Governance (Governor)",
+  "shortDescription": "AI Context & AI Governance",
   "homepage": "https://superamplify.com",
   "repository": "https://github.com/Super-Amplify/super-amplify-plugin",
   "logo": "assets/logo.svg",
