@@ -1,4 +1,4 @@
-# Super Amplify Multi-Lab Plugin Submission Tracker (v2.0.0)
+# Super Amplify Multi-Lab Plugin Submission Tracker (v2.0.1)
 
 Exported from canonical source for public repository `https://github.com/Super-Amplify/super-amplify-plugin`.
 

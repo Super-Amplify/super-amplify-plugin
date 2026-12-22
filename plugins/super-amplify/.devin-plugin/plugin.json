@@ -1,7 +1,7 @@
 {
   "name": "super-amplify",
   "displayName": "Super Amplify",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Query organization AI context from Curator and run Governor policy, PHI, budget, and release readiness checks",
   "shortDescription": "AI Context & AI Governance",
   "homepage": "https://superamplify.com",

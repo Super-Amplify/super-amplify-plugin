@@ -8,7 +8,7 @@ description: Guide safe onboarding to Super Amplify Curator (AI Context) and Gov
 ## Connect via OAuth 2.1 + PKCE
 
 1. Connect the **Super Amplify** remote MCP server (`https://superamplify.com/api/agent/mcp`).
-2. Complete browser sign-in on `https://superamplify.com/connect/oauth/consent`.
+2. Complete browser sign-in on `https://superamplify.com/agent/oauth/authorize`.
 3. Select a least-privilege read-only preset (nothing is pre-checked by default):
    - **Curator + Governor Recommended (Read-only)**: organization context, Company Brain, standards, metrics, policies, preflight, and routing.
    - **Curator Context (Read-only)**: Company Brain, ICM+, standards, metrics, and codebases.

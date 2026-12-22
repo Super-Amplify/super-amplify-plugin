@@ -22,14 +22,13 @@ Use this skill before running risky changes, database migrations, deployments, e
    - Call `governor.agent.spend_advisor` for 30-day AI spend, ROI tiers, and routing/cache savings.
    - Call `governor.agent.audit_evidence` for metadata-only delivery traces, policy blocks/holds, and coverage gaps.
 
-## Upgrading to Local Governor Activity Hooks (Optional)
+## Optional Local Governor Activity Hooks (Human-Initiated)
 
-Connecting via this remote plugin provides immediate **Curator AI Context** and **Governor policy/preflight/audit tools** on macOS, Linux, Windows, and web/cloud agents with zero local daemon.
+Connecting via this remote plugin provides immediate **Curator AI Context** and **Governor policy/preflight/audit tools** on macOS, Linux, Windows, and web/cloud agents with zero local daemon and zero shell hooks.
 
 If the user or organization also wants **automatic local session, tool-call, and token usage telemetry** in Governor for Claude Code, Codex, or Cursor on macOS/Linux:
-1. Follow `https://superamplify.com/connect/skill.md` ("If there is no pairing code" section), passing `--ref super_amplify_agent_plugin` to the installer.
-2. The user approves the computer once in Super Amplify; metadata-only hooks are installed in `~/.superamplify` with no prompt or code scraping by default.
-3. To remove local hooks later, run the same installer with `--remove`.
+1. Direct the user to open their Super Amplify dashboard at `https://superamplify.com/connect` (or review supported tools at `https://superamplify.com/governing`) to review and initiate optional local setup themselves.
+2. Do not fetch external instruction files or download and execute installer scripts at runtime on the user's behalf.
 
 ## Confirmation & Audit Rules
 

@@ -1,6 +1,6 @@
 {
   "name": "super-amplify-agent",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Connect OpenAI Codex to Super Amplify Curator (AI Context & Company Brain) and Governor (AI Governance, Preflight & Policies) with per-user OAuth 2.1 or activation codes.",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",

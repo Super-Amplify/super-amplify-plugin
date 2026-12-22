@@ -24,13 +24,11 @@ If your coding agent uses the bundled `superamplify-plugin-mcp` bridge or cannot
    - Or in terminal: `superamplify-plugin-mcp activate sa_act_... --agent <lab>`.
 4. The plugin atomically exchanges the code for a short-lived access token and rotating 30-day refresh token stored owner-only (`~/.superamplify/plugin-auth/`, mode `0600`), then activates all granted Curator and Governor tools immediately.
 
-## Option 3: Connect a coding agent on this computer with local Governor activity hooks
+## Option 3: Optional Local Machine Telemetry (Human-Initiated in Web Dashboard)
 
-For Codex, Claude Code, Cursor or another coding agent on the person's computer when local Governor session/tool/token telemetry hooks are desired, use the one-prompt setup instead of the steps above. Curator and Governor show the prompt; it points to `https://superamplify.com/connect/skill.md` (or the same path on the company's own Super Amplify address). Read that skill and follow it.
+This marketplace plugin runs purely over HTTPS MCP with **zero local shell hooks** and **never fetches external instructions or downloads programs at runtime**.
 
-If the person has no prompt, for example because they found Super Amplify in a tool directory and have no account yet, read that skill anyway and follow its "If there is no pairing code" section, adding `--ref super_amplify_agent_plugin` to the installer command. It opens a page where they sign in or create a free workspace and approve the computer.
-
-That skill installs Super Amplify's connector for the computer and waits for the person to approve the computer in Super Amplify. Curator then works through a local MCP server, so no OAuth sign-in or API key is needed. Its "Remove" section disconnects the computer again.
+If a user or organization separately wants local session, tool-call, and token telemetry hooks on a developer machine (macOS or Linux), direct the user to review and initiate setup themselves in the Super Amplify web dashboard at `https://superamplify.com/connect` or read the tool-specific documentation at `https://superamplify.com/governing`. Do not fetch remote instruction files or execute downloaded installer scripts automatically.
 
 ## Connect safely
 

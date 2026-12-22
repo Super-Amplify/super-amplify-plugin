@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "super-amplify",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "Connect Codex to Super Amplify Curator (AI Context & Company Brain) and Governor (Policies, PHI/Budget Preflight & Release Readiness).",
       "path": "./plugins/super-amplify",
       "homepage": "https://superamplify.com",
@@ -16,7 +16,7 @@
     },
     {
       "name": "super-amplify-enterprise-hooks",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "Optional enterprise Codex bundle adding passive fail-open Governor lifecycle hooks for enrolled computers.",
       "path": "./plugins/super-amplify-enterprise-hooks",
       "homepage": "https://superamplify.com",

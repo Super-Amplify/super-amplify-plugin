@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "super-amplify",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "Marketplace-safe default bundle: Curator AI Context + Governor AI Governance over scoped remote MCP (OAuth 2.1 or Stripe-style activation code), skills, rules, and read-only subagents.",
       "author": {
         "name": "Super Amplify LLC",
@@ -22,7 +22,7 @@
     },
     {
       "name": "super-amplify-enterprise-hooks",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "Enterprise self-hosted variant adding passive fail-open Governor lifecycle hooks that forward to an enrolled local Super Amplify connector.",
       "author": {
         "name": "Super Amplify LLC",

@@ -1,4 +1,4 @@
-# Super Amplify AI Context & Governance Plugin (v2.0.0)
+# Super Amplify AI Context & Governance Plugin (v2.0.1)
 
 Connect any AI coding agent or AI assistant to **Super Amplify Curator** (organization AI context, 5-layer ICM+ packets, Company Brain answers, standards, metrics, codebases, and coding skills) and **Super Amplify Governor** (organization policies, PHI/secret/budget preflight, model routing, spend ROI, audit evidence, and 3-pass release readiness).
 

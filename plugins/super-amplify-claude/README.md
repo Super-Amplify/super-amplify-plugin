@@ -1,4 +1,4 @@
-# Super Amplify for Claude (v2.0.0)
+# Super Amplify for Claude (v2.0.1)
 
 Connect Claude Code and Claude Cowork to **Super Amplify Curator** (organization AI context, Company Brain, 5-layer ICM+ packets, standards, metrics, and codebases) and **Super Amplify Governor** (organization AI policies, preflight checks, model routing, spend ROI, audit evidence, and 3-pass release readiness).
 

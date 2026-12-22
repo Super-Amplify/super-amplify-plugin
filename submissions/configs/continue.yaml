@@ -1,5 +1,5 @@
 name: Super Amplify AI Context & Governance
-version: 2.0.0
+version: 2.0.1
 schema: v1
 mcpServers:
   - name: Super Amplify

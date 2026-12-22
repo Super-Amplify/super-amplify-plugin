@@ -1,6 +1,6 @@
 {
   "name": "@superamplify/plugin-mcp",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Zero-dependency MCP activation & OAuth refresh bridge for Super Amplify Curator (AI Context) and Governor (AI Governance) across coding agents.",
   "license": "MIT",
   "type": "module",

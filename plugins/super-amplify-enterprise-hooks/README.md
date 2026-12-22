@@ -1,6 +1,6 @@
 > **Enterprise Self-Hosted Hook Variant**: Includes passive fail-open Governor lifecycle hooks (`hooks/governor-hook.sh`) that forward metadata-only hook events to `~/.superamplify/bin/superamplify` only when enrolled. For vendor marketplaces, use `plugins/super-amplify`.
 
-# Super Amplify AI Context & Governance Plugin (v2.0.0)
+# Super Amplify AI Context & Governance Plugin (v2.0.1)
 
 Connect any AI coding agent or AI assistant to **Super Amplify Curator** (organization AI context, 5-layer ICM+ packets, Company Brain answers, standards, metrics, codebases, and coding skills) and **Super Amplify Governor** (organization policies, PHI/secret/budget preflight, model routing, spend ROI, audit evidence, and 3-pass release readiness).
 

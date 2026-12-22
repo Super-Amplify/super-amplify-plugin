@@ -21,7 +21,7 @@ import { createInterface } from 'node:readline';
 import { fileURLToPath } from 'node:url';
 
 export const DEFAULT_ORIGIN = 'https://superamplify.com';
-export const BRIDGE_VERSION = '2.0.0';
+export const BRIDGE_VERSION = '2.0.1';
 const MAX_LINE_BYTES = 1024 * 1024;
 const ACTIVATION_CODE_PREFIX = 'sa_act_';
 

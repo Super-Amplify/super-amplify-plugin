@@ -19,7 +19,7 @@ Add the following entry to your MCP settings JSON (`cline_mcp_settings.json`, `m
 
 ### Authentication (OAuth 2.1 or Stripe-Style Activation Code)
 
-1. **OAuth 2.1 + PKCE (Automatic)**: When the MCP client supports OAuth 2.1 Dynamic Client Registration, connecting to `https://superamplify.com/api/agent/mcp` opens `https://superamplify.com/connect/oauth/consent` where the user signs in, selects a least-privilege tool preset (zero tools pre-checked), and approves access.
+1. **OAuth 2.1 + PKCE (Automatic)**: When the MCP client supports OAuth 2.1 Dynamic Client Registration, connecting to `https://superamplify.com/api/agent/mcp` opens `https://superamplify.com/agent/oauth/authorize` where the user signs in, selects a least-privilege tool preset (zero tools pre-checked), and approves access.
 2. **Stripe-Style Activation Code (Universal Fallback)**: For clients without automatic OAuth 2.1 DCR, use the bundled zero-dependency stdio bridge below and ask the user to generate a single-use 10-minute `sa_act_...` code at `https://superamplify.com/connect/activate?agent=cline`.
 
 ## Option 2: Zero-Dependency Local Stdio Activation Bridge (Node.js >= 20)

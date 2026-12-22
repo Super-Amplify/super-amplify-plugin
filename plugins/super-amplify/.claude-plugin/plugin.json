@@ -1,6 +1,6 @@
 {
   "name": "super-amplify-agent",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Connect Claude Code to Super Amplify Curator (AI Context & Company Brain) and Governor (AI Governance, Preflight & Policies) via scoped remote MCP, skills, rules, and read-only subagents.",
   "author": {
     "name": "Super Amplify LLC",
